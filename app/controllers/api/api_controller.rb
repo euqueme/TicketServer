@@ -3,8 +3,14 @@ module Api
   class ApiController < ActionController::API
     before_action :authenticate_request
     attr_reader :current_user
+    # Manejo global para registros no encontrados
+    rescue_from ActiveRecord::RecordNotFound, with: :record_not_found
 
     private
+
+    def record_not_found(error)
+      render json: { error: "Registro no encontrado" }, status: :not_found
+    end
 
     def authenticate_request
       header = request.headers['Authorization']

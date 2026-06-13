@@ -6,6 +6,9 @@ Rails.application.routes.draw do
     # Restringido a index, show y create (según tus políticas de admin)
     resources :users, only: [:index, :show, :create]
 
+    # 2. Rutas para administración de Aplicaciones
+    resources :aplicaciones
+
     end
   end
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html

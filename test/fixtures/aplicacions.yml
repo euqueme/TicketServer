@@ -15,3 +15,11 @@ two:
   estado_servicio: activo
   created_at: 2026-06-12 10:00:00
   updated_at: 2026-06-12 10:00:00
+
+erp:
+  id: app_erp1
+  nombre: Sistema ERP
+  descripcion: Sistema de planificación de recursos empresariales
+  estado_servicio: activo
+  created_at: 2026-06-12 10:00:00
+  updated_at: 2026-06-12 10:00:00
