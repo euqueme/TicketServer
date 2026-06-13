@@ -10,7 +10,15 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_06_13_015924) do
+ActiveRecord::Schema[8.1].define(version: 2026_06_13_040557) do
+  create_table "aplicacions", id: :string, force: :cascade do |t|
+    t.datetime "created_at", null: false
+    t.string "descripcion", limit: 255, null: false
+    t.string "estado_servicio", limit: 30, default: "activo", null: false
+    t.string "nombre", limit: 100, null: false
+    t.datetime "updated_at", null: false
+  end
+
   create_table "usuarios", id: :string, force: :cascade do |t|
     t.datetime "created_at", null: false
     t.string "departamento", limit: 100, null: false

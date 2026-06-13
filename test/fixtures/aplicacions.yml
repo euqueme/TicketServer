@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  id: app_erp
+  nombre: Sistema ERP
+  descripcion: Sistema de planificación de recursos empresariales
+  estado_servicio: activo
+  created_at: 2026-06-12 10:00:00
+  updated_at: 2026-06-12 10:00:00
+
+two:
+  id: app_crm
+  nombre: Sistema CRM
+  descripcion: Sistema de gestión de relaciones con clientes
+  estado_servicio: activo
+  created_at: 2026-06-12 10:00:00
+  updated_at: 2026-06-12 10:00:00
