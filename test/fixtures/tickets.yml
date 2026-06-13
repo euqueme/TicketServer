@@ -25,3 +25,30 @@ two:
   asignado_a_id: usr_maru
   created_at: 2026-06-12 11:00:00
   updated_at: 2026-06-12 11:30:00
+
+ticket_uno:
+  id: "tkt_fixture_001"
+  titulo: "Fallo en inicio de sesión"
+  descripcion: "No puedo acceder usando mi cuenta activa."
+  tipo: solicitud
+  prioridad: "alta"
+  estado: "abierto"
+  aplicacion_id: app_erp1 # Referencia al id en aplicaciones.yml
+  creado_por_id: usr_fixture_004 # Referencia al id en usuarios.yml
+  asignado_a_id: usr_fixture_004
+  created_at: 2026-06-12 11:00:00
+  updated_at: 2026-06-12 11:30:00
+
+
+ticket_dos:
+  id: "tkt_fixture_002"
+  titulo: "Error de Renderizado"
+  descripcion: "El dashboard tarda mucho en cargar los gráficos."
+  tipo: solicitud
+  prioridad: "media"
+  estado: "en_espera"
+  aplicacion_id: aplicacion_dos
+  creado_por_id: usr_fixture_003
+  asignado_a_id: usr_maruusr_fixture_003
+  created_at: 2026-06-12 11:00:00
+  updated_at: 2026-06-12 11:30:00

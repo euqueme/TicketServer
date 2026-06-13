@@ -12,6 +12,8 @@ class Ticket < ApplicationRecord
   belongs_to :asignado, class_name: 'Usuario', foreign_key: :asignado_a_id, optional: true
   has_many :comentarios, dependent: :destroy
 
+  before_create :set_uuid_id
+
   # Validaciones
   validates :titulo, presence: true, length: { maximum: 200 }
   validates :descripcion, presence: true
@@ -33,5 +35,9 @@ class Ticket < ApplicationRecord
     if estado == 'en_progreso' && asignado_a_id.nil?
       errors.add(:estado, "Un ticket no puede pasar a 'En Progreso' sin tener un agente técnico asignado.")
     end
+  end
+
+  def set_uuid_id
+    self.id = SecureRandom.uuid if self.id.blank?
   end
 end

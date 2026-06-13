@@ -9,6 +9,8 @@ Rails.application.routes.draw do
     # 2. Rutas para administración de Aplicaciones
     resources :aplicaciones
 
+    # 3. Rutas para administración de Tickets
+    resources :tickets
     end
   end
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
