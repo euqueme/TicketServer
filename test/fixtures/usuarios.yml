@@ -1,15 +1,29 @@
 # Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
 
 one:
-  id: usr_fixture_001
-  nombre_completo: Usuario Uno
-  email: usuario_uno@example.com
-  rol: user
+  id: usr_maru
+  nombre_completo: María Rodríguez
+  email: maru@example.com
+  rol: admin
   departamento: Desarrollo
 
 two:
-  id: usr_fixture_002
-  nombre_completo: Usuario Dos
-  email: usuario_dos@example.com
-  rol: admin
+  id: usr_juan
+  nombre_completo: Juan García
+  email: juan@example.com
+  rol: user
+  departamento: Soporte
+
+three:
+  id: usr_fixture_001
+  nombre_completo: Usuario Fixture Uno
+  email: fixture_uno@example.com
+  rol: user
   departamento: Administración
+
+four:
+  id: usr_fixture_002
+  nombre_completo: Usuario Fixture Dos
+  email: fixture_dos@example.com
+  rol: admin
+  departamento: Ventas

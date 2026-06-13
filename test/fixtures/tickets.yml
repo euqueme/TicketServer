@@ -1,0 +1,27 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  id: INC-2026-0001
+  titulo: Error de conexión en módulo de reportes
+  descripcion: Los usuarios reportan que no pueden acceder al módulo de reportes desde hace 2 horas
+  tipo: incidente
+  prioridad: alta
+  estado: abierto
+  aplicacion_id: app_erp
+  creado_por_id: usr_maru
+  asignado_a_id: 
+  created_at: 2026-06-12 10:00:00
+  updated_at: 2026-06-12 10:00:00
+
+two:
+  id: SOL-2026-0001
+  titulo: Solicitud de nuevo usuario en contabilidad
+  descripcion: Se necesita crear un nuevo usuario para María García en el departamento de contabilidad con acceso a módulos de contabilidad
+  tipo: solicitud
+  prioridad: media
+  estado: en_progreso
+  aplicacion_id: app_crm
+  creado_por_id: usr_juan
+  asignado_a_id: usr_maru
+  created_at: 2026-06-12 11:00:00
+  updated_at: 2026-06-12 11:30:00
