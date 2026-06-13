@@ -14,4 +14,9 @@ class Usuario < ApplicationRecord
   def set_default_rol
     self.rol ||= "user"
   end
+
+  def generate_token
+    verifier = ActiveSupport::MessageVerifier.new(Rails.application.secret_key_base)
+    verifier.generate(self.id)
+  end
 end

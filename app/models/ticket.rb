@@ -10,6 +10,7 @@ class Ticket < ApplicationRecord
   belongs_to :aplicacion, class_name: 'Aplicacion', foreign_key: :aplicacion_id
   belongs_to :creador, class_name: 'Usuario', foreign_key: :creado_por_id
   belongs_to :asignado, class_name: 'Usuario', foreign_key: :asignado_a_id, optional: true
+  has_many :comentarios, dependent: :destroy
 
   # Validaciones
   validates :titulo, presence: true, length: { maximum: 200 }

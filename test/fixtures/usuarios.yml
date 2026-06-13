@@ -27,3 +27,17 @@ four:
   email: fixture_dos@example.com
   rol: admin
   departamento: Ventas
+
+admin:
+  id: usr_fixture_003
+  nombre_completo: "Administrador de Pruebas"
+  email: "admin@example.com"
+  rol: "admin"
+  departamento: "Soporte de TI"
+
+normal:
+  id: usr_fixture_004
+  nombre_completo: "Usuario Normal"
+  email: "user@example.com"
+  rol: "solicitante"
+  departamento: "Ventas y Mercadeo"
