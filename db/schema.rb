@@ -10,13 +10,22 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_06_13_044806) do
+ActiveRecord::Schema[8.1].define(version: 2026_06_13_052722) do
   create_table "aplicacions", id: :string, force: :cascade do |t|
     t.datetime "created_at", null: false
     t.string "descripcion", limit: 255, null: false
     t.string "estado_servicio", limit: 30, default: "activo", null: false
     t.string "nombre", limit: 100, null: false
     t.datetime "updated_at", null: false
+  end
+
+  create_table "comentarios", id: :string, force: :cascade do |t|
+    t.text "contenido", null: false
+    t.datetime "created_at", null: false
+    t.string "ticket_id", null: false
+    t.datetime "updated_at", null: false
+    t.string "usuario_id", null: false
+    t.index ["ticket_id", "created_at"], name: "index_comentarios_on_ticket_id_and_created_at"
   end
 
   create_table "tickets", id: :string, force: :cascade do |t|
@@ -45,6 +54,8 @@ ActiveRecord::Schema[8.1].define(version: 2026_06_13_044806) do
     t.index ["email"], name: "index_usuarios_on_email", unique: true
   end
 
+  add_foreign_key "comentarios", "tickets", on_delete: :cascade
+  add_foreign_key "comentarios", "usuarios"
   add_foreign_key "tickets", "aplicacions"
   add_foreign_key "tickets", "usuarios", column: "asignado_a_id", on_delete: :nullify
   add_foreign_key "tickets", "usuarios", column: "creado_por_id"

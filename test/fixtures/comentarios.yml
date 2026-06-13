@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  id: COM-0001
+  ticket_id: INC-2026-0001
+  usuario_id: usr_maru
+  contenido: Este es el primer comentario del ticket. Se ha revisado el error y se está trabajando en la solución.
+  created_at: 2026-06-12 10:00:00
+  updated_at: 2026-06-12 10:00:00
+
+two:
+  id: COM-0002
+  ticket_id: SOL-2026-0001
+  usuario_id: usr_juan
+  contenido: Se ha creado exitosamente el usuario en el sistema con los permisos necesarios.
+  created_at: 2026-06-12 11:00:00
+  updated_at: 2026-06-12 11:00:00
